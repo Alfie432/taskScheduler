@@ -133,12 +133,12 @@ void removeTicket(Ticket *head, int ID)
         return;
     }
 
-    int complete = 0;
-    Ticket *temp = head;
+    // ! int complete = 0; remove this line if you don't use this variable 
+    Ticket *temp = head; // temp is just the current node
 
-    while (temp->next->next != NULL)
+    while (temp->next != NULL)
     {
-        if (temp->next->id == ID)
+        if (temp->id == ID)
         {
             // when the ticket is found
             Ticket *before = temp;

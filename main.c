@@ -10,11 +10,11 @@ int main(void)
     int choice;
     int id;
 
-    Ticket *head = (Ticket *)malloc(sizeof(Ticket)); // type casting makes sure the memory is for a Ticket structure
+    Ticket *head = (Ticket *)malloc(sizeof(Ticket)); // type casting makes sure the memory is for the Ticket node structure
     // keep the head node empty, its purpose is to only point to the linkedList, not be apart of it
     head->next = NULL;
-    head->id = -1;
-    head->priority = -1;
+    head->id = -1; // value to identify the head
+    head->priority = -1; // value to identify the head 
     *head->task = '\0';
 
     while (1)
